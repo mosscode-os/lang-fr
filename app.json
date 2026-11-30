@@ -1,0 +1,13 @@
+{
+  "id": "org.mosscode.lang-fr",
+  "type": "lang",
+  "lang": "fr",
+  "lang_name": "Français",
+  "name": "Französisch",
+  "version": "1.0.0",
+  "os_min": "0.14",
+  "category": "Sprachen",
+  "description": "Französische Texte für das OS und alle eigenen Apps, mit Schrift für œ, Œ und Ÿ.",
+  "i18n": {"en": {"name": "French", "description": "French texts for the OS and all own apps, with a font for œ, Œ and Ÿ."},
+           "fr": {"name": "Français", "description": "Textes en français pour l’OS et toutes les applications Mosscode."}}
+}
