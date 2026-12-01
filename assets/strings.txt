@@ -653,3 +653,23 @@ system=Mosscode {1} · gate ABI {2} · actif depuis {3} min
 log=Journal de batterie
 log.hint=Écrit chaque minute la durée de fonctionnement, la tension et la charge dans akku.csv, dans le dossier de données de l’app (continue en arrière-plan).
 log.count={1} entrées dans akku.csv
+
+[os.mosscode.reader]
+title=Liseuse
+books=Livres
+nobooks=Pas encore de livres. Placez des fichiers EPUB ou texte (.epub, .txt) dans le dossier « books » de la carte SD.
+nocard=Pas de carte SD. Les livres vont dans le dossier « books » de la carte.
+hint=Touchez à droite pour tourner la page, à gauche pour revenir, en haut pour le menu. Un appui long ramène à l’écran d’accueil.
+new=nouveau
+read={1} % lu
+continue=Reprendre la lecture
+library=Liste des livres
+size=Taille du texte
+sizes=Petit|Moyen|Grand|Très grand
+contents=Sommaire
+setting=Mise en page du chapitre …
+opening=Ouverture du livre …
+unreadable=« {1} » ne peut pas être ouvert ({2}).
+drm=« {1} » est protégé contre la copie (DRM) et ne peut pas être lu.
+empty=Le livre ne contient pas de texte.
+footer={1} / {2} · {3} %
