@@ -2,6 +2,7 @@
   "id": "org.mosscode.lang-fr",
   "type": "lang",
   "lang": "fr",
+  "keyboard": "fr-azerty",
   "lang_name": "Français",
   "name": "Französisch",
   "version": "1.0.0",
