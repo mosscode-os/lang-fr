@@ -1,6 +1,7 @@
 # STATUS – Sprachpaket Französisch (`org.mosscode.lang-fr`)
 
 ## Aktueller Stand
+- Version 1.10.0 (für Mosscode 0.38.0): Texte für „WLAN und Updates“ (WLAN, Netze, System-Update) und „Katalog aus dem Netz laden“ (1064 Texte).
 - Version 1.9.0 (für Mosscode 0.37.0): Texte für „Datum und Uhrzeit“, „Scharfe Schrift (Test)“ und „Version X wiederherstellen“ (1012 Texte). `os_min` "0.22".
 - Version 1.8.0: Texte für Mosscode 0.36.0 (MeshCore: Bereich je Kanal, Nachbarn, Zugriffsliste, Regionen, Längenhinweis; Meshtastic: Längenhinweis; Store: Suche, Kategorien, Rollback), maschinell übersetzt.
 - Version 1.7.0: Wecker-Texte (Mosscode 0.34.0: Tage, einmalig, Bearbeiten in der Uhr-App, Schlummern), maschinell übersetzt.
